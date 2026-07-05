@@ -1,2 +1,3 @@
 # New-Demo-
-Just to learn about guthub
+Just to learn about github
+day one of learning about github
